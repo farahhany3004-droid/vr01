@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japandi Living Room VR</title>
+  <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+</head>
+
+<body>
+
+<a-scene background="color: #D9D5CF">
+
+  <!-- LIGHTING -->
+  <a-entity light="type: ambient; color: #FFFFFF; intensity: 0.85"></a-entity>
+  <a-entity light="type: directional; color: #FFE1BE; intensity: 1"
+            position="2 4 3"></a-entity>
+
+  <!-- FLOOR -->
+  <a-box position="0 -0.05 -2"
+         width="5" height="0.1" depth="4"
+         color="#A98D72"></a-box>
+
+  <!-- BACK WALL -->
+  <a-box position="0 1.5 -4"
+         width="5" height="3" depth="0.1"
+         color="#E5DED4"></a-box>
+
+  <!-- SIDE WALLS -->
+  <a-box position="-2.5 1.5 -2"
+         width="0.1" height="3" depth="4"
+         color="#B8B0A5"></a-box>
+
+  <a-box position="2.5 1.5 -2"
+         width="0.1" height="3" depth="4"
+         color="#B8B0A5"></a-box>
+
+  <!-- RUG -->
+  <a-box position="0 0.02 -1.8"
+         width="3.5" height="0.04" depth="2"
+         color="#D2C5B5"></a-box>
+
+  <!-- SOFA BASE -->
+  <a-box position="0 0.4 -2.6"
+         width="2.2" height="0.45" depth="0.85"
+         color="#8E7770"></a-box>
+
+  <!-- SOFA BACK -->
+  <a-box position="0 0.85 -2.95"
+         width="2.2" height="0.75" depth="0.2"
+         color="#8E7770"></a-box>
+
+  <!-- SOFA ARMS -->
+  <a-box position="-1.05 0.65 -2.6"
+         width="0.18" height="0.55" depth="0.85"
+         color="#A47C6B"></a-box>
+
+  <a-box position="1.05 0.65 -2.6"
+         width="0.18" height="0.55" depth="0.85"
+         color="#A47C6B"></a-box>
+
+  <!-- SOFA CUSHIONS -->
+  <a-box position="-0.55 0.78 -2.45"
+         width="0.55" height="0.4" depth="0.18"
+         color="#C77B5B"></a-box>
+
+  <a-box position="0.5 0.78 -2.45"
+         width="0.55" height="0.4" depth="0.18"
+         color="#D7C8B7"></a-box>
+
+  <!-- COFFEE TABLE -->
+  <a-cylinder position="0 0.45 -1.35"
+              radius="0.65" height="0.12"
+              color="#765A46"></a-cylinder>
+
+  <!-- TABLE BASE -->
+  <a-cylinder position="0 0.23 -1.35"
+              radius="0.22" height="0.35"
+              color="#765A46"></a-cylinder>
+
+  <!-- SIDE TABLE -->
+  <a-cylinder position="1.65 0.35 -2.1"
+              radius="0.3" height="0.55"
+              color="#B68D6C"></a-cylinder>
+
+  <!-- TV UNIT -->
+  <a-box position="0 0.35 -3.82"
+         width="2.4" height="0.45" depth="0.25"
+         color="#765A46"></a-box>
+
+  <!-- TV -->
+  <a-box position="0 1.5 -3.9"
+         width="1.7" height="1" depth="0.08"
+         color="#252525"></a-box>
+
+  <!-- ARTWORK -->
+  <a-box position="-1.8 1.7 -3.9"
+         width="0.75" height="1" depth="0.05"
+         color="#C77B5B"></a-box>
+
+  <!-- PLANT POT -->
+  <a-cylinder position="-2 0.3 -0.8"
+              radius="0.25" height="0.4"
+              color="#9B725B"></a-cylinder>
+
+  <!-- PLANT STEM -->
+  <a-cylinder position="-2 0.9 -0.8"
+              radius="0.04" height="0.9"
+              color="#52634C"></a-cylinder>
+
+  <!-- PLANT LEAVES -->
+  <a-sphere position="-2 1.4 -0.8"
+            radius="0.35"
+            color="#66775B"></a-sphere>
+
+  <a-sphere position="-1.7 1.2 -0.8"
+            radius="0.23"
+            color="#66775B"></a-sphere>
+
+  <a-sphere position="-2.3 1.2 -0.8"
+            radius="0.23"
+            color="#66775B"></a-sphere>
+
+  <!-- FLOOR LAMP BASE -->
+  <a-cylinder position="2 0.08 -3"
+              radius="0.22" height="0.12"
+              color="#765A46"></a-cylinder>
+
+  <!-- FLOOR LAMP STEM -->
+  <a-cylinder position="2 1.05 -3"
+              radius="0.035" height="1.9"
+              color="#4D4A43"></a-cylinder>
+
+  <!-- LAMP SHADE -->
+  <a-cone position="2 2.05 -3"
+          radius-bottom="0.3"
+          radius-top="0.12"
+          height="0.45"
+          color="#D8C6AC"></a-cone>
+
+  <!-- CAMERA -->
+  <a-camera position="0 1.6 0"
+            look-controls
+            wasd-controls="acceleration: 18">
+  </a-camera>
+
+</a-scene>
+
+</body>
+</html>
